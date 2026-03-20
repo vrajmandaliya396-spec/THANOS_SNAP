@@ -66,9 +66,9 @@ while True:
 
         # ✨ Neon Glow
         for r in range(25, 5, -5):
-            cv2.circle(img, (cx, cy), r, (255, 0, 255), 1)
+            cv2.circle(img, (cx, cy), r, (25, 0, 255), 1)
 
-        cv2.circle(img, (cx, cy), 8, (255, 0, 255), -1)
+        cv2.circle(img, (cx, cy), 8, (205, 100, 25), -1)
 
         # ✨ Particle trail
         particles.append([cx, cy, random.randint(-3, 3), random.randint(-3, 3), 10])
